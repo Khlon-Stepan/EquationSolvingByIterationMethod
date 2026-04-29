@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4b4f479f5974d6a2f04c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "JEWs_FUNCTION",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "JEWs_FUNCTION::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-JEWs_FUNCTION-Debug-36afeb2fc7d2aae3b0c3.json",
+					"name" : "JEWs_FUNCTION",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "JEWs_FUNCTION_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-JEWs_FUNCTION_autogen-Debug-a5592ff366a7cd86fc34.json",
+					"name" : "JEWs_FUNCTION_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "JEWs_FUNCTION_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-JEWs_FUNCTION_autogen_timestamp_deps-Debug-02c1318ded52d3dedbcd.json",
+					"name" : "JEWs_FUNCTION_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug",
+		"source" : "/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

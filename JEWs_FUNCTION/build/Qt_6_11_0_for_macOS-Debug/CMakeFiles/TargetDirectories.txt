@@ -1,0 +1,9 @@
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/JEWs_FUNCTION.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/list_install_components.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/install.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/install/local.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/install/strip.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/JEWs_FUNCTION_autogen_timestamp_deps.dir
+/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/JEWs_FUNCTION_autogen.dir

@@ -3,7 +3,7 @@
 NumberInputWidget::NumberInputWidget(QWidget *parent, IntegWidget* graph_area) : QWidget(parent) {
     this->graph_area = graph_area;
     // Создаем поля для ввода чисел
-    // this->setStyleSheet("background-color: white;");
+    setFixedSize(200, 200);
     QLabel *label1 = new QLabel("a:", this);
     QLabel *label2 = new QLabel("b:", this);
 
@@ -21,7 +21,7 @@ NumberInputWidget::NumberInputWidget(QWidget *parent, IntegWidget* graph_area) :
     spinBox2->setSingleStep(0.1);
     spinBox2->setValue(this->graph_area->b);
 
-    QPushButton *processBtn = new QPushButton("Ввести", this);
+    QPushButton *processBtn = new QPushButton("Enter", this);
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
 
     QHBoxLayout *row1 = new QHBoxLayout();
@@ -44,8 +44,8 @@ void NumberInputWidget::processNumbers() {
     double a = spinBox1->value();
     double b = spinBox2->value();
     if (a >= b) {
-        QMessageBox::information(this, "Ошибка",
-                                 QString("Данные некорректны\n"));
+        QMessageBox::information(this, "Error",
+                                 QString("Incorrect input\n"));
         spinBox1->setValue(this->graph_area->a);
         spinBox2->setValue(this->graph_area->b);
         return;
@@ -57,8 +57,8 @@ void NumberInputWidget::processNumbers() {
     graph_area->setX0((a + b) / 2.0);
     graph_area->update();
 
-    QMessageBox::information(this, "Обработка завершена",
-                             QString("Новое a: %1\nНовое b: %2\n")
+    QMessageBox::information(this, "Variables are changed",
+                             QString("New a: %1\nNew b: %2\n")
                                  .arg(a, 0, 'f', 3)
                                  .arg(b, 0, 'f', 3));
 }

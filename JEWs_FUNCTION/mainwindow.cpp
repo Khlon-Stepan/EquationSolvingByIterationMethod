@@ -1,9 +1,9 @@
 #include "mainwindow.h"
 #include "config.h"
-#include "graphwidget.h"
 #include "integwidget.h"
 #include "inputborders.h"
 #include "inputeps.h"
+#include "showlinebutton.h"
 
 #include <cmath>
 
@@ -29,16 +29,16 @@ MainWindow::MainWindow(QWidget *parent)
     std::function<double(double, double)> myG = [](double x, double y) { return exp(y * x); };
     bool solve_eq = true;
 
-    IntegWidget* graphArea2 = new IntegWidget(this, myF, myG, xl, yl, xr, yr, a, b, ag, bg, solve_eq);
-    NumberInputWidget* input_borders = new NumberInputWidget(this, graphArea2);
-    input_borders->setFixedSize(200, 100);
+    IntegWidget* graphArea = new IntegWidget(this, myF, myG, xl, yl, xr, yr, a, b, ag, bg, solve_eq);
+    ShowLineButton* showButton = new ShowLineButton(this, graphArea);
+    nmainLayout->addWidget(showButton);
+    NumberInputWidget* input_borders = new NumberInputWidget(this, graphArea);
     if (solve_eq) {
-        EpsInputWidget* input_eps = new EpsInputWidget(this, graphArea2);
-        input_eps->setFixedSize(200, 100);
+        EpsInputWidget* input_eps = new EpsInputWidget(this, graphArea);
         nmainLayout->addWidget(input_eps);
     }
     nmainLayout->addWidget(input_borders);
-    mainLayout->addWidget(graphArea2);
+    mainLayout->addWidget(graphArea);
     mainLayout->addLayout(nmainLayout);
 }
 

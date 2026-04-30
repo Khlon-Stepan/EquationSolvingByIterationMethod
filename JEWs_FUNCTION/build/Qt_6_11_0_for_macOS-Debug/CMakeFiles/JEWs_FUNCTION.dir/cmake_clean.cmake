@@ -20,6 +20,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/JEWs_FUNCTION.dir/mainwindow.cpp.o.d"
   "CMakeFiles/JEWs_FUNCTION.dir/scale.cpp.o"
   "CMakeFiles/JEWs_FUNCTION.dir/scale.cpp.o.d"
+  "CMakeFiles/JEWs_FUNCTION.dir/showlinebutton.cpp.o"
+  "CMakeFiles/JEWs_FUNCTION.dir/showlinebutton.cpp.o.d"
   "JEWs_FUNCTION.app/Contents/MacOS/JEWs_FUNCTION"
   "JEWs_FUNCTION.pdb"
   "JEWs_FUNCTION_autogen/mocs_compilation.cpp"

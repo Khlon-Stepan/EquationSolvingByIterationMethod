@@ -973,11 +973,6 @@ CMakeFiles/JEWs_FUNCTION.dir/main.cpp.o: \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qpainter.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qtextoption.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qpen.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/graphwidget.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.h \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/QRegularExpression \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/qregularexpression.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/QApplication \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/qapplication.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/qcoreapplication.h \

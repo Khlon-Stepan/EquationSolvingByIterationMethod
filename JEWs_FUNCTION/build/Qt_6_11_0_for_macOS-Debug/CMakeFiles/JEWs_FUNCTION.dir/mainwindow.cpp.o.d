@@ -973,11 +973,6 @@ CMakeFiles/JEWs_FUNCTION.dir/mainwindow.cpp.o: \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qpainter.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qtextoption.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qpen.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/graphwidget.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.h \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/QRegularExpression \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/qregularexpression.h \
   /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/config.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/QVBoxLayout \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/qboxlayout.h \
@@ -1006,6 +1001,10 @@ CMakeFiles/JEWs_FUNCTION.dir/mainwindow.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/__fwd/stack.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/c++/v1/print \
   /Library/Developer/CommandLineTools/SDKs/MacOSX26.2.sdk/usr/include/unistd.h \
+  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h \
+  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.h \
+  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/QRegularExpression \
+  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/qregularexpression.h \
   /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/inputborders.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/QApplication \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/qapplication.h \
@@ -1036,4 +1035,5 @@ CMakeFiles/JEWs_FUNCTION.dir/mainwindow.cpp.o: \
   /Users/gutark/Qt/6.11.0/macos/lib/QtGui.framework/Headers/qtextdocument.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Headers/qurl.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtWidgets.framework/Headers/QHBoxLayout \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/inputeps.h
+  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/inputeps.h \
+  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showlinebutton.h

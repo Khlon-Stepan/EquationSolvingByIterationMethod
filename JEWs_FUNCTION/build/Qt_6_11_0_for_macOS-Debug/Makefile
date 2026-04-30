@@ -417,6 +417,30 @@ scale.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JEWs_FUNCTION.dir/build.make CMakeFiles/JEWs_FUNCTION.dir/scale.cpp.s
 .PHONY : scale.cpp.s
 
+showlinebutton.o: showlinebutton.cpp.o
+.PHONY : showlinebutton.o
+
+# target to build an object file
+showlinebutton.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JEWs_FUNCTION.dir/build.make CMakeFiles/JEWs_FUNCTION.dir/showlinebutton.cpp.o
+.PHONY : showlinebutton.cpp.o
+
+showlinebutton.i: showlinebutton.cpp.i
+.PHONY : showlinebutton.i
+
+# target to preprocess a source file
+showlinebutton.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JEWs_FUNCTION.dir/build.make CMakeFiles/JEWs_FUNCTION.dir/showlinebutton.cpp.i
+.PHONY : showlinebutton.cpp.i
+
+showlinebutton.s: showlinebutton.cpp.s
+.PHONY : showlinebutton.s
+
+# target to generate assembly for a file
+showlinebutton.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JEWs_FUNCTION.dir/build.make CMakeFiles/JEWs_FUNCTION.dir/showlinebutton.cpp.s
+.PHONY : showlinebutton.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -459,6 +483,9 @@ help:
 	@echo "... scale.o"
 	@echo "... scale.i"
 	@echo "... scale.s"
+	@echo "... showlinebutton.o"
+	@echo "... showlinebutton.i"
+	@echo "... showlinebutton.s"
 .PHONY : help
 
 

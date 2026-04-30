@@ -41,7 +41,8 @@
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/integwidget.cpp",
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/main.cpp",
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/mainwindow.cpp",
-				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.cpp"
+				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.cpp",
+				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showline.cpp"
 			],
 			"recurse" : true
 		},
@@ -64,7 +65,8 @@
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/integfunction.h",
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/integwidget.h",
 				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/mainwindow.h",
-				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h"
+				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h",
+				"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showline.h"
 			],
 			"recurse" : true
 		},

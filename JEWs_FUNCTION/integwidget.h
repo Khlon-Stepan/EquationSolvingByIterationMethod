@@ -21,6 +21,7 @@ public:
     void setEqFlag(bool eq_flag);
     void setEqFlag2(bool eq_flag2);
     void setSolveEq(bool solve_eq);
+    bool getSolveEq();
     IntegWidget(QWidget *parent, std::function<double(double)>& f, std::function<double(double, double)>& g, int xl, int yl, int xr, int yr, double a, double b, double ag, double bg, bool solve_eq);
 
 private:

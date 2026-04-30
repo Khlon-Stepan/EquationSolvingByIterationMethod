@@ -4,7 +4,6 @@
 #include <QMainWindow>
 #include <QWidget>
 #include <QPainter>
-#include "graphwidget.h"
 
 class MainWindow : public QMainWindow
 {

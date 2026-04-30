@@ -725,10 +725,6 @@
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/limits.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/ptrcheck.h \
   /Library/Developer/CommandLineTools/usr/lib/clang/17/include/stdarg.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/graphwidget.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.h \
-  /Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/QRegularExpression \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/q17memory.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/q20bit.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/q20functional.h \
@@ -806,7 +802,6 @@
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qprocessordetection.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qrect.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qrefcount.h \
-  /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qregularexpression.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qscopedpointer.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qscopeguard.h \
   /Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/qset.h \

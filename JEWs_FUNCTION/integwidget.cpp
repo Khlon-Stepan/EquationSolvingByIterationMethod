@@ -19,6 +19,10 @@ void IntegWidget::setSolveEq(bool solve_eq) {
     this->solve_eq = solve_eq;
 }
 
+bool IntegWidget::getSolveEq() {
+    return this->solve_eq;
+}
+
 void IntegWidget::setX0(double x0) {
     this->x0 = x0;
 }
@@ -98,20 +102,14 @@ void IntegWidget::paintEvent(QPaintEvent *event)
             }
 
             if (eq_flag2) {
-                // QMessageBox *msgBox = new QMessageBox(this);
-                // msgBox->setAttribute(Qt::WA_DeleteOnClose);
-                // msgBox->setWindowTitle("Уравнение решено");
-                // msgBox->setText(QString("x = %1\n").arg(cur_x, 0, 'f', 6));
-                // msgBox->setStandardButtons(QMessageBox::Ok);
-                // msgBox->show();
                 if (abs(h(cur_x) - cur_x) < eps) {
-                    QMessageBox::information(this, "Уравнение решено",
+                    QMessageBox::information(this, "Equation has solved",
                                              QString("x = %1\ndelta = %2\n")
                                                  .arg(cur_x, 0, 'f', 15)
                                                  .arg(h(cur_x) - cur_x, 0, 'f', 15));
                 } else {
-                    QMessageBox::information(this, "Уравнение решено",
-                                             QString("Нет решения"));
+                    QMessageBox::information(this, "Equation has solved",
+                                             QString("There is no solution"));
                 }
             }
             eq_flag2 = false;

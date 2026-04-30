@@ -435,6 +435,12 @@
 			"MU",
 			"EWIEGA46WW/moc_scale.cpp",
 			null
+		],
+		[
+			"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showlinebutton.h",
+			"MU",
+			"EWIEGA46WW/moc_showlinebutton.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -533,6 +539,11 @@
 		],
 		[
 			"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showlinebutton.cpp",
 			"MU",
 			null
 		]

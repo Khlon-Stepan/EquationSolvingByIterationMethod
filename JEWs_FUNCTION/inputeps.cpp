@@ -3,6 +3,7 @@
 EpsInputWidget::EpsInputWidget(QWidget *parent, IntegWidget* graph_area) : QWidget(parent) {
     this->graph_area = graph_area;
     QLabel *label = new QLabel("eps:", this);
+    setFixedSize(200, 200);
 
     spinBox = new QDoubleSpinBox(this);
     spinBox->setRange(0.000001, 999999.999999);
@@ -10,7 +11,7 @@ EpsInputWidget::EpsInputWidget(QWidget *parent, IntegWidget* graph_area) : QWidg
     spinBox->setDecimals(6);
     spinBox->setSingleStep(0.0001);
 
-    QPushButton *processBtn = new QPushButton("Решить для данного eps", this);
+    QPushButton *processBtn = new QPushButton("Solve for this eps", this);
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
 
     QHBoxLayout *row1 = new QHBoxLayout();
@@ -31,7 +32,4 @@ void EpsInputWidget::processNumbers() {
     graph_area->setEqFlag(true);
     graph_area->setEqFlag2(true);
     graph_area->update();
-    // QMessageBox::information(this, "Обработка завершена",
-    //                          QString("Новое eps: %1\n")
-    //                              .arg(eps, 0, 'f', 3));
 }

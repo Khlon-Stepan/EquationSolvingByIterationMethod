@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-4b4f479f5974d6a2f04c.json",
+					"jsonFile" : "directory-.-Debug-8849813711526f42ebad.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "JEWs_FUNCTION::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-JEWs_FUNCTION-Debug-b26c33ee43b1d756e77b.json",
+					"jsonFile" : "target-JEWs_FUNCTION-Debug-2f1051351d9ab0e4b828.json",
 					"name" : "JEWs_FUNCTION",
 					"projectIndex" : 0
 				},

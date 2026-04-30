@@ -747,8 +747,6 @@ JEWs_FUNCTION_autogen/timestamp: \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/build/Qt_6_11_0_for_macOS-Debug/JEWs_FUNCTION_autogen/moc_predefs.h \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/config.h \
-	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/graphwidget.cpp \
-	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/graphwidget.h \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.cpp \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/greed.h \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/inputborders.cpp \
@@ -764,6 +762,8 @@ JEWs_FUNCTION_autogen/timestamp: \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/mainwindow.h \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.cpp \
 	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/scale.h \
+	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showlinebutton.cpp \
+	/Users/gutark/Documents/JEWs_FUNCTION/JEWs_FUNCTION/showlinebutton.h \
 	/Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/QRegularExpression \
 	/Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/q17memory.h \
 	/Users/gutark/Qt/6.11.0/macos/lib/QtCore.framework/Versions/A/Headers/q20bit.h \
